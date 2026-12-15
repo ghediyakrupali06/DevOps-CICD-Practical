@@ -1,0 +1,33 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+h1 {
+    color: #38bdf8;
+}
+
+.card {
+    background: #1e293b;
+    padding: 25px;
+    margin: 15px auto;
+    max-width: 400px;
+    border-radius: 10px;
+    border: 1px solid #334155;
+}
+
+button {
+    background: #0284c7;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#status {
+    color: #22c55e;
+}
