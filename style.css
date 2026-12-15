@@ -31,3 +31,18 @@ button {
 #status {
     color: #22c55e;
 }
+nav {
+    background: #1e293b;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
