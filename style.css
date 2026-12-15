@@ -46,3 +46,11 @@ nav a {
 nav a:hover {
     color: #38bdf8;
 }
+footer {
+    margin-top: 40px;
+    padding: 20px;
+    background: #1e293b;
+    color: white;
+    border-radius: 8px;
+    text-align: center;
+}
