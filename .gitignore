@@ -1,0 +1,29 @@
+# Environment Variables
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Log Files
+*.log
+
+# Private Keys and Certificates
+*.pem
+*.key
+*.pfx
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+
+# Build Files
+dist/
+build/
+
+# Temporary Files
+*.tmp
+Thumbs.db
+.DS_Store
